@@ -85,8 +85,8 @@ ECG arrhythmia detection, real-time event detection for IoT
 ---
 
 ## 📫 Contact
-- **Email:** saeedamini.b@gmail.com  
-- **LinkedIn:** (add link)  
+- **Email:** saeed.amiinii@gmail.com  
+- **LinkedIn:** www.linkedin.com/in/saeidamiinii  
 - **GitHub:** You’re already here—explore the pinned projects below 👇
 
 ---
